@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitalicia — Tu futuro financiero, asegurado | Plan Personal de Retiro</title>
+    <meta name="description" content="Descubre el Plan Personal de Retiro ideal para ti. Compara AXA, Seguros Monterrey y GNP con nuestra asesora virtual Alicia. Proyecciones actuariales y beneficios fiscales personalizados.">
+    <meta name="keywords" content="plan personal de retiro, PPR, seguro de vida, ahorro para el retiro, deducibilidad fiscal, LISR, México">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- html2pdf.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="data/insurers.js"></script>
+    <script src="js/actuarial-engine.js"></script>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/landing.css">
+    <link rel="stylesheet" href="css/widget.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/logo.jpeg" type="image/jpeg">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         NAVBAR
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <a href="#" class="navbar-logo">
+                <img src="assets/logo.jpeg" alt="Vitalicia" id="navbar-logo-img">
+                <span class="logo-text">Vitalicia</span>
+            </a>
+            <div class="navbar-links" id="nav-links">
+                <a href="#beneficios">Beneficios</a>
+                <a href="#como-funciona">¿Cómo funciona?</a>
+                <a href="#estadisticas">Resultados</a>
+                <a href="#" class="nav-cta-btn" id="nav-cta" data-action="open-chat">Hablar con Alicia</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         HERO SECTION
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-elements">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <div class="orb orb-4"></div>
+            <div class="orb orb-5"></div>
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+        </div>
+        <div class="container hero-content">
+            <h1>
+                Tu futuro financiero,<br>
+                <span class="highlight">asegurado.</span>
+            </h1>
+            <p class="subtitle">
+                Descubre el Plan Personal de Retiro ideal para ti. Nuestra asesora virtual
+                <strong>Alicia</strong> te guía paso a paso con proyecciones actuariales reales
+                y una comparativa personalizada de las mejores aseguradoras de México.
+            </p>
+            <div class="hero-actions">
+                <button class="cta-button pulse" id="hero-cta" data-action="open-chat">
+                    <span>💬</span> Hablar con Alicia
+                </button>
+                <a href="#como-funciona" class="cta-button-outline">
+                    <span>📊</span> ¿Cómo funciona?
+                </a>
+            </div>
+            <div class="hero-actions" style="margin-top: 1.5rem; gap: 1rem; opacity: 0.7; animation: fadeInUp 0.8s ease 0.6s both;">
+                <span style="font-size: 0.85rem; color: var(--muted-text);">🔒 Datos 100% seguros</span>
+                <span style="font-size: 0.85rem; color: var(--muted-text);">⚡ Resultados en minutos</span>
+                <span style="font-size: 0.85rem; color: var(--muted-text);">📋 Reporte PDF gratuito</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         BENEFITS SECTION
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="benefits section-padding" id="beneficios">
+        <div class="container">
+            <h2 class="section-heading animate-on-scroll">
+                ¿Por qué un <span class="text-gradient">Plan Personal de Retiro</span>?
+            </h2>
+            <p class="section-subheading animate-on-scroll">
+                Un PPR es mucho más que una cuenta de ahorro. Es tu estrategia integral para un retiro digno.
+            </p>
+            <div class="benefits-grid stagger-children">
+                <div class="benefit-card glass-card animate-on-scroll">
+                    <div class="icon">💰</div>
+                    <h3>Deducibilidad Fiscal</h3>
+                    <p>Reduce tu carga fiscal deduciendo hasta el 10% de tu ingreso bruto anual bajo el Art. 151 de la LISR. Ahorra miles de pesos en impuestos cada año.</p>
+                </div>
+                <div class="benefit-card glass-card animate-on-scroll">
+                    <div class="icon">📈</div>
+                    <h3>Rendimientos Superiores</h3>
+                    <p>Tu dinero trabaja para ti con rendimientos que superan la inflación. Proyecciones con tasas garantizadas y portafolios indexados.</p>
+                </div>
+                <div class="benefit-card glass-card animate-on-scroll">
+                    <div class="icon">🛡️</div>
+                    <h3>Protección Integral</h3>
+                    <p>Incluye seguro de vida e invalidez que protege a tu familia. Un plan de retiro y protección, todo en uno.</p>
+                </div>
+                <div class="benefit-card glass-card animate-on-scroll">
+                    <div class="icon">🎯</div>
+                    <h3>Flexibilidad Total</h3>
+                    <p>Ajusta tus aportaciones según tus posibilidades. Sin compromisos rígidos, con la libertad de adaptar tu plan a tu vida.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         HOW IT WORKS
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="how-it-works section-padding" id="como-funciona">
+        <div class="container">
+            <h2 class="section-heading animate-on-scroll">
+                <span class="text-gradient">3 pasos</span> hacia tu retiro ideal
+            </h2>
+            <p class="section-subheading animate-on-scroll">
+                Nuestro proceso es rápido, transparente y personalizado.
+            </p>
+            <div class="steps">
+                <div class="step animate-on-scroll">
+                    <div class="step-number">1</div>
+                    <h3>Cuéntanos sobre ti</h3>
+                    <p>Alicia te hará preguntas sencillas sobre tu edad, ingresos y metas de retiro. Todo en una conversación amigable.</p>
+                </div>
+                <div class="step animate-on-scroll">
+                    <div class="step-number">2</div>
+                    <h3>Análisis actuarial</h3>
+                    <p>Nuestro motor de cálculo procesa tu información con modelos financieros profesionales para proyectar tu fondo de retiro.</p>
+                </div>
+                <div class="step animate-on-scroll">
+                    <div class="step-number">3</div>
+                    <h3>Comparativa personalizada</h3>
+                    <p>Recibe un reporte detallado comparando las mejores opciones del mercado, con beneficios fiscales y proyecciones claras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         STATS SECTION
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="stats section-padding" id="estadisticas">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item animate-on-scroll">
+                    <span class="number" data-target="15000" data-prefix="" data-suffix="+">0</span>
+                    <span class="label">Proyecciones realizadas</span>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <span class="number" data-target="98" data-suffix="%">0</span>
+                    <span class="label">Satisfacción del cliente</span>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <span class="number" data-target="3" data-suffix="">0</span>
+                    <span class="label">Aseguradoras comparadas</span>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <span class="number" data-target="5" data-suffix=" min">0</span>
+                    <span class="label">Tiempo promedio de análisis</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         FINAL CTA
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="final-cta section-padding">
+        <div class="container text-center">
+            <h2 class="section-heading animate-on-scroll">
+                ¿Listo para <span class="text-gradient">asegurar tu futuro</span>?
+            </h2>
+            <p class="section-subheading animate-on-scroll">
+                Inicia tu análisis personalizado ahora. Es gratuito, rápido y sin compromiso.
+            </p>
+            <button class="cta-button pulse animate-on-scroll" data-action="open-chat" style="font-size: 1.1rem; padding: 18px 40px;">
+                <span>🚀</span> Comenzar mi análisis gratuito
+            </button>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">Vitalicia</span>
+                    <p>Tu futuro financiero, asegurado. Plataforma de análisis y comparativa de Planes Personales de Retiro en México.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Producto</h4>
+                    <ul>
+                        <li><a href="#beneficios">Beneficios</a></li>
+                        <li><a href="#como-funciona">¿Cómo funciona?</a></li>
+                        <li><a href="#" data-action="open-chat">Hablar con Alicia</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#aviso-privacidad">Aviso de Privacidad</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Aviso Legal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:contacto@vitalicia.mx">contacto@vitalicia.mx</a></li>
+                        <li><a href="tel:+525512345678">+52 55 1234 5678</a></li>
+                        <li><a href="#">CDMX, México</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vitalicia. Todos los derechos reservados.</p>
+                <p>Las proyecciones financieras son estimaciones y no garantizan resultados futuros. Consulte con un asesor certificado.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         CHAT WIDGET
+         ═══════════════════════════════════════════════════════════════════════════ -->
+
+    <!-- Floating Trigger Button -->
+    <button class="widget-trigger" id="widget-trigger" aria-label="Abrir chat con Alicia">
+        <svg class="icon icon-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <span class="notification-badge" style="display: none;">1</span>
+    </button>
+
+    <!-- Chat Widget Container -->
+    <div class="widget-container closed" id="widget-container">
+        <!-- Header -->
+        <div class="widget-header">
+            <div class="avatar">
+                <span>A</span>
+            </div>
+            <div class="info">
+                <span class="name">Alicia</span>
+                <span class="status">
+                    <span class="status-dot"></span>
+                    En línea
+                </span>
+            </div>
+            <button class="close-btn" id="widget-close" aria-label="Cerrar chat">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="widget-progress" id="widget-progress" style="display: none;">
+            <div class="bar-track">
+                <div class="bar" style="width: 0%"></div>
+            </div>
+            <span class="label">Paso 0 de 7</span>
+        </div>
+
+        <!-- Chat Area -->
+        <div class="chat-area" id="chat-area">
+            <!-- Messages will be injected here by the chat engine -->
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area disabled" id="input-area">
+            <input 
+                type="text" 
+                id="chat-input" 
+                placeholder="Selecciona una opción arriba..." 
+                disabled
+                autocomplete="off">
+            <button class="send-btn" id="send-btn" aria-label="Enviar mensaje">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         SCRIPTS
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <script src="js/actuarial-engine.js"></script>
+    <script src="js/ui-renderer.js"></script>
+    <script src="js/chat-engine.js"></script>
+    <script src="js/pdf-generator.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
